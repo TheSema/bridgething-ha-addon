@@ -1,0 +1,1 @@
+# bridgething-ha-addon
