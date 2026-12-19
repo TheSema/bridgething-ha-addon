@@ -1,0 +1,25 @@
+name: bridgething Gateway
+version: "0.1.0"
+slug: bridgething_gateway
+description: Gateway für das Spotify Car Thing (bridgething), das per USB am Home-Assistant-Host hängt.
+url: https://github.com/JoeyEamigh/bridgething
+arch:
+  - amd64
+  - aarch64
+startup: services
+boot: auto
+host_network: true
+init: false
+options:
+  device_url: ""
+  ha_url: "http://127.0.0.1:8123"
+  ha_token: ""
+  entities: []
+  activate_home_assistant_app: true
+schema:
+  device_url: str?
+  ha_url: str
+  ha_token: password?
+  entities:
+    - str
+  activate_home_assistant_app: bool

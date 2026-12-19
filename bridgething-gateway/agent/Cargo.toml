@@ -1,0 +1,19 @@
+[package]
+name = "bridgething-ha-agent"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ha-agent"
+path = "src/main.rs"
+
+[dependencies]
+bridgething-host-gateway = { path = "../host-gateway" }
+bridgething-delivery = { path = "../delivery/core" }
+bridgething-gateway = { path = "../gateway-rs", features = ["native-ws"] }
+libbridgething = { path = "../lib" }
+tokio = { workspace = true, features = ["full"] }
+tracing = { workspace = true }
+anyhow = "1.0"
+uuid = { workspace = true }
